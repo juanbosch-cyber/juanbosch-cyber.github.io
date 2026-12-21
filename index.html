@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIMULA FÁCIL IA – simulador gratuito de processos químicos da UFSJ</title>
+<meta name="description" content="SIMULA FÁCIL IA, da UFSJ: simulador gratuito de processos químicos, bioprocessos, alimentos, nucleares, de minas e metalurgia, no navegador, criado pelo Prof. Juan Canellas Bosch Neto. Site oficial: juanbosch-cyber.github.io/simulafacil.">
+<meta name="author" content="Juan Canellas Bosch Neto">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#073b4c">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://juanbosch-cyber.github.io/">
+<link rel="icon" href="/simulafacil/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/simulafacil/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="SIMULA FÁCIL IA">
+<meta property="og:title" content="SIMULA FÁCIL IA – simulador gratuito de processos químicos da UFSJ">
+<meta property="og:description" content="Site oficial do SIMULA FÁCIL IA, simulador gratuito de processos químicos criado na UFSJ pelo Prof. Juan Canellas Bosch Neto.">
+<meta property="og:url" content="https://juanbosch-cyber.github.io/">
+<meta property="og:image" content="https://juanbosch-cyber.github.io/simulafacil/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://juanbosch-cyber.github.io/#website",
+      "name": "SIMULA FÁCIL IA",
+      "alternateName": ["SIMULA FACIL IA", "Simula Fácil", "SIMULA FÁCIL IA – UFSJ"],
+      "url": "https://juanbosch-cyber.github.io/",
+      "inLanguage": "pt-BR",
+      "description": "Site oficial do SIMULA FÁCIL IA, simulador gratuito de processos químicos e bioprocessos para o ensino de engenharia, criado na UFSJ.",
+      "creator": { "@id": "https://juanbosch-cyber.github.io/simulafacil/#autor" },
+      "publisher": { "@id": "https://juanbosch-cyber.github.io/simulafacil/#autor" },
+      "about": { "@id": "https://juanbosch-cyber.github.io/simulafacil/#simulafacil" },
+      "hasPart": { "@id": "https://juanbosch-cyber.github.io/simulafacil/#site" },
+      "sameAs": ["https://github.com/juanbosch-cyber/simulafacil"]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://juanbosch-cyber.github.io/simulafacil/#simulafacil",
+      "name": "SIMULA FÁCIL IA",
+      "url": "https://juanbosch-cyber.github.io/simulafacil/simulador.html",
+      "mainEntityOfPage": "https://juanbosch-cyber.github.io/simulafacil/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Navegador (Windows, macOS, Linux, Android, iOS)",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "disambiguatingDescription": "Simulador gratuito de processos químicos e bioprocessos para o ensino de engenharia, criado na UFSJ (Universidade Federal de São João del-Rei) pelo Prof. Juan Canellas Bosch Neto. Endereço oficial: https://juanbosch-cyber.github.io/simulafacil/",
+      "sameAs": ["https://github.com/juanbosch-cyber/simulafacil"],
+      "author": { "@id": "https://juanbosch-cyber.github.io/simulafacil/#autor" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://juanbosch-cyber.github.io/simulafacil/#autor",
+      "name": "Juan Canellas Bosch Neto",
+      "jobTitle": "Professor de Engenharia Química",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Universidade Federal de São João del-Rei (UFSJ)", "url": "https://ufsj.edu.br" },
+      "sameAs": ["https://github.com/juanbosch-cyber"]
+    }
+  ]
+}
+</script>
+<style>
+/* página raiz do endereço juanbosch-cyber.github.io: apresenta o SIMULA FÁCIL IA e leva ao site oficial.
+   Fontes do próprio site (/simulafacil/fontes), sem recursos de fora. Toque: 44 px. */
+@font-face { font-family: 'Nunito'; font-style: normal; font-display: swap; font-weight: 900; src: url(/simulafacil/fontes/nunito-latin-900-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+2190-2193; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-display: swap; font-weight: 800; src: url(/simulafacil/fontes/nunito-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+2190-2193; }
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-display: swap; font-weight: 400; src: url(/simulafacil/fontes/ibm-plex-sans-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-display: swap; font-weight: 600; src: url(/simulafacil/fontes/ibm-plex-sans-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+:root {
+  --tap: 44px; --deep: #073b4c; --ocean: #0a6f86; --teal: #0a8f8c; --sun: #ffc93c; --sun-ink: #2a1b00;
+  --ink: #11262d; --muted: #4d6168; --bg: #f3f8f8; --panel: #fff; --line: #d6e1e4;
+}
+:root[data-theme="dark"] { --ink: #e6f1f3; --muted: #a6bcc2; --bg: #0c1a1f; --panel: #12262d; --line: #24414a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #e6f1f3; --muted: #a6bcc2; --bg: #0c1a1f; --panel: #12262d; --line: #24414a; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 17px; line-height: 1.55; color: var(--ink); background: var(--bg); overflow-x: hidden; }
+a { color: var(--ocean); text-underline-offset: 2px; }
+:root[data-theme="dark"] a { color: #7fd3df; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; border-radius: 6px; }
+.hero { background: linear-gradient(135deg, var(--deep), var(--ocean) 60%, var(--teal)); color: #fff; padding: 56px 20px 64px; }
+.wrap { max-width: 960px; margin: 0 auto; }
+.marca { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+.marca img { width: 56px; height: 56px; border-radius: 50%; background: #fff; }
+.kicker { font: 800 14px/1.2 'Nunito', sans-serif; letter-spacing: .12em; color: var(--sun); text-transform: uppercase; }
+h1 { font: 900 clamp(40px, 8vw, 72px)/1.02 'Nunito', sans-serif; margin: 8px 0 14px; letter-spacing: -.01em; }
+.sub { font: 800 clamp(20px, 3.2vw, 28px)/1.25 'Nunito', sans-serif; margin: 0 0 18px; max-width: 30ch; }
+.txt { max-width: 62ch; margin: 0 0 28px; color: #e2f5f3; }
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.bt { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 12px 22px; border-radius: 999px; font: 800 17px/1.2 'Nunito', sans-serif; text-decoration: none; }
+.bt-sol { background: var(--sun); color: var(--sun-ink); }
+.bt-sol:hover { background: #ffd866; }
+.bt-cl { border: 2px solid rgba(255, 255, 255, .7); color: #fff; }
+.bt-cl:hover { background: rgba(255, 255, 255, .14); }
+main { padding: 40px 20px 24px; }
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cartao { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+.cartao h2 { font: 800 19px/1.25 'Nunito', sans-serif; margin: 0 0 6px; }
+.cartao p { margin: 0; color: var(--muted); font-size: 16px; }
+.linguas { margin-top: 32px; }
+.linguas h2 { font: 800 19px/1.25 'Nunito', sans-serif; margin: 0 0 10px; }
+.linguas ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.linguas a { display: block; min-height: var(--tap); padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); text-decoration: none; color: var(--ink); }
+.linguas a:hover { border-color: var(--ocean); }
+.linguas b { margin-right: 8px; }
+footer { padding: 24px 20px 40px; color: var(--muted); font-size: 15px; }
+footer p { margin: 0 0 6px; }
+@media (max-width: 420px) { .hero { padding: 40px 16px 48px; } main, footer { padding-left: 16px; padding-right: 16px; } .bt { width: 100%; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="marca"><img src="/simulafacil/icon-192.png" alt="" width="56" height="56"><span class="kicker">Engenharia Química · UFSJ</span></div>
+    <h1>SIMULA FÁCIL IA</h1>
+    <p class="sub">Simulador gratuito de processos químicos, bioprocessos, alimentos, nuclear, de minas e metalurgia</p>
+    <p class="txt">Site oficial do SIMULA FÁCIL IA, criado na Universidade Federal de São João del-Rei (UFSJ) pelo Prof. Juan Canellas Bosch Neto. Abre direto no navegador, inclusive no celular, sem instalação, com mais de 40 mil compostos químicos, exemplos prontos e agente de IA.</p>
+    <div class="botoes">
+      <a class="bt bt-sol" href="/simulafacil/simulador.html">Abrir o simulador</a>
+      <a class="bt bt-cl" href="/simulafacil/">Conhecer o programa</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="cartoes">
+      <section class="cartao"><h2>Gratuito e no navegador</h2><p>Sem instalação: funciona no computador e no celular, em português, espanhol, chinês e inglês.</p></section>
+      <section class="cartao"><h2>Feito para o ensino</h2><p>Fluxogramas com balanços de massa e energia, equações de cada equipamento e desenhos em corte para os alunos.</p></section>
+      <section class="cartao"><h2>Da UFSJ</h2><p>Projeto do Prof. Juan Canellas Bosch Neto, do curso de Engenharia Química da UFSJ, com código aberto no GitHub.</p></section>
+    </div>
+    <section class="linguas" aria-labelledby="tl">
+      <h2 id="tl">Outras línguas</h2>
+      <ul>
+        <li><a href="/simulafacil/?lang=es-ES" hreflang="es" lang="es"><b>Español:</b> simulador gratuito de procesos químicos de la UFSJ</a></li>
+        <li><a href="/simulafacil/zh/" hreflang="zh-CN" lang="zh-CN"><b>中文：</b>巴西 UFSJ 免费化工流程模拟器</a></li>
+        <li><a href="/simulafacil/?lang=en-US" hreflang="en" lang="en"><b>English:</b> free chemical process simulator from UFSJ</a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Endereço oficial: <a href="https://juanbosch-cyber.github.io/simulafacil/">juanbosch-cyber.github.io/simulafacil</a></p>
+    <p>Código: <a href="https://github.com/juanbosch-cyber/simulafacil">github.com/juanbosch-cyber/simulafacil</a> · Licença GPL-3.0</p>
+  </div>
+</footer>
+<script>
+/* tema claro/escuro: o mesmo de todo o site (localStorage 'sf-tema'); sem escolha, segue o sistema */
+(function () { var t = null; try { t = localStorage.getItem('sf-tema'); } catch (e) {} if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); })();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juanbosch-cyber.github.io/sitemap.xml
+Sitemap: https://juanbosch-cyber.github.io/simulafacil/sitemap.xml
